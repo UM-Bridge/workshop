@@ -70,12 +70,16 @@ Tuesday, 8 December 2026
 |       | Andrés Miniguano-Trujillo (King’s College London)                                               |
 |       | Kseniia Kurishchenko (Barcelona Supercomputing Center)                                                    |
 |       | Stefania Colombo (Politecnico di Milano)                                                       |
+|       | Linus Seelinger (Pasteur Labs)                                           |
+|       | Joseph Muré (EDF)                                                       |
+|       | Tamadur Albaraghtheh (Helmholtz-Zentrum Hereon)                        |
 | 15:00 | Mario Wille, Technical University of Munich                                            |
 |       | Title: High-Order ADER-DG on GPUs for Uncertainty Quantification of Landslide Tsunamis with ExaHyPE and UM-Bridge         |
 | 15:30 | Chung Ming Loi, Durham University                                            |
 |       | Title: TBD                                                |
 | 16:00 | Coffee break                                                            |
-| 16:30 | Invited Talk: TBD                       |
+| 16:30 | Pawel Lipskiy, Durham University                       |
+|       | Title: Faster Analytic Hessians in Roofit                                      |
 | 17:00 | Closing Remarks / Wrap-up                                               |
 
 ## Abstracts
@@ -120,5 +124,11 @@ wave equation. To mitigate the effect of phase shifts in the pressure time serie
 
   Abstract: Landslide-generated tsunamis are hard to predict because their impact depends on uncertain slide parameters such as volume, friction and rheology. Quantifying these uncertainties requires many runs of expensive, high-resolution simulations. ExaHyPE is an open-source engine that solves hyperbolic PDEs with arbitrary high-order derivative (ADER) discontinuous Galerkin methods and a posteriori finite volume subcell limiting. It runs on GPUs from all major vendors on supercomputers. We have already coupled ExaHyPE tsunami models to UQ methods through UM-Bridge for a multilevel Bayesian inversion of an earthquake source. Our goal is now to extend this workflow from earthquake-generated tsunamis to landslide-generated tsunamis. With ExaSkred, built on ExaHyPE, we simulate the landslide together with the tsunami it generates on adaptive grids entirely on GPUs and present our first steps towards UQ for these coupled simulations.
 
+- **Speaker: Pawel Lipskiy**
 
+  Title: Faster Analytic Hessians in Roofit
+
+  Abstract: Nearly every statistical result in high-energy physics ends with a likelihood minimization. The ROOT framework is used for processing petabytes of Large Hadron Collider Data. Within it, the RooFit library is responsible for building likelihoods and Minuit2 minimizes it. Traditionally this uses numerical derivatives. More recently, RooFit generates a self-contained C++ representation of the likelihood and differentiates it at runtime with Clad, a Clang/LLVM source-transformation AD plugin.
+
+  Clad's Hessian support promises an exact second-derivative matrix at O(N) rather than O(N²) evaluations. However, the performance of it is still behind numeric methods. This talk explores how Clad computes Hessians, and how their performance can be improved. 
 
