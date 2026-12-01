@@ -78,7 +78,7 @@ Tuesday, 8 December 2026
 | 15:30 | Chung Ming Loi, Durham University                                            |
 |       | Title: TBD                                                |
 | 16:00 | Coffee break                                                            |
-| 16:30 | Pawel Lipskiy, Durham University                       |
+| 16:30 | Pavel Lipskiy, Durham University                       |
 |       | Title: Faster Analytic Hessians in Roofit                                      |
 | 17:00 | Closing Remarks / Wrap-up                                               |
 
@@ -124,7 +124,7 @@ wave equation. To mitigate the effect of phase shifts in the pressure time serie
 
   Abstract: Landslide-generated tsunamis are hard to predict because their impact depends on uncertain slide parameters such as volume, friction and rheology. Quantifying these uncertainties requires many runs of expensive, high-resolution simulations. ExaHyPE is an open-source engine that solves hyperbolic PDEs with arbitrary high-order derivative (ADER) discontinuous Galerkin methods and a posteriori finite volume subcell limiting. It runs on GPUs from all major vendors on supercomputers. We have already coupled ExaHyPE tsunami models to UQ methods through UM-Bridge for a multilevel Bayesian inversion of an earthquake source. Our goal is now to extend this workflow from earthquake-generated tsunamis to landslide-generated tsunamis. With ExaSkred, built on ExaHyPE, we simulate the landslide together with the tsunami it generates on adaptive grids entirely on GPUs and present our first steps towards UQ for these coupled simulations.
 
-- **Speaker: Pawel Lipskiy**
+- **Speaker: Pavel Lipskiy**
 
   Title: Faster Analytic Hessians in Roofit
 
