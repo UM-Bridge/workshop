@@ -44,9 +44,9 @@ Monday, 7 December 2026
 | ----- | --------------------------------------------------------------------------------------------- |
 | 13:00 | Welcome                                                                                       |
 | 13:05 | Anne Reinarz (Durham University): Introduction to UM-Bridge                                   |
-| 13:40 | Practical: UM-Bridge basics / Participants' projects                                          |
-| 14:20 | TBD : Intro containers, containerized UM-Bridge models/benchmarks                             |
-| 14:40 | Practical: Containerized models / Participants' projects                                      |
+| 13:40 | Dmitry Nikolaenko (Durham University): Practical session on UM-Bridge basics / Participants' projects                                          |
+| 14:20 | Anne Reinarz : Intro containers, containerized UM-Bridge models/benchmarks                             |
+| 14:40 | Dmitry Nikolaenko (Durham University): Practical session on Containerized models / Participants' projects                                      |
 | 15:00 | Coffee break                                                                                  |
 | 15:30 | Andrea Morini, Technical University of Braunschweig                                           |
 |       | Title: StatFEMEUCLID.jl: Data assimilation and model discovery supported by UMBridge.jl       |
@@ -64,7 +64,7 @@ Tuesday, 8 December 2026
 | Time  | Session                                                                 |
 | ----- | ----------------------------------------------------------------------- |
 | 13:00 | Chung Ming Loi (Durham University): UM-Bridge models in the cloud and on classical HPC               |
-| 13:30 | Practical: UM-Bridge cloud + HPC / Participants' projects        |
+| 13:30 | Dmitry Nikolaenko (Durham University): Practical session on UM-Bridge cloud + HPC / Participants' projects        |
 | 14:00 | Short break / discussion                                                |
 | 14:30 | Lightning talks                                                           |
 |       | Andrés Miniguano-Trujillo (King’s College London)                                               |
@@ -76,7 +76,7 @@ Tuesday, 8 December 2026
 | 15:00 | Mario Wille, Technical University of Munich                                            |
 |       | Title: High-Order ADER-DG on GPUs for Uncertainty Quantification of Landslide Tsunamis with ExaHyPE and UM-Bridge         |
 | 15:30 | Chung Ming Loi, Durham University                                            |
-|       | Title: TBD                                                |
+|       | Title: Learning Noise from Plasma Simulation with a Heteroscedastic Gaussian Process                             |
 | 16:00 | Coffee break                                                            |
 | 16:30 | Pavel Lipskiy, Durham University                       |
 |       | Title: Faster Analytic Hessians in Roofit                                      |
@@ -123,6 +123,12 @@ wave equation. To mitigate the effect of phase shifts in the pressure time serie
   Title: High-Order ADER-DG on GPUs for Uncertainty Quantification of Landslide Tsunamis with ExaHyPE and UM-Bridge
 
   Abstract: Landslide-generated tsunamis are hard to predict because their impact depends on uncertain slide parameters such as volume, friction and rheology. Quantifying these uncertainties requires many runs of expensive, high-resolution simulations. ExaHyPE is an open-source engine that solves hyperbolic PDEs with arbitrary high-order derivative (ADER) discontinuous Galerkin methods and a posteriori finite volume subcell limiting. It runs on GPUs from all major vendors on supercomputers. We have already coupled ExaHyPE tsunami models to UQ methods through UM-Bridge for a multilevel Bayesian inversion of an earthquake source. Our goal is now to extend this workflow from earthquake-generated tsunamis to landslide-generated tsunamis. With ExaSkred, built on ExaHyPE, we simulate the landslide together with the tsunami it generates on adaptive grids entirely on GPUs and present our first steps towards UQ for these coupled simulations.
+
+- **Speaker: Chung Ming Loi**
+
+  Title: Learning Noise from Plasma Simulation with a Heteroscedastic Gaussian Process
+
+  Abstract: Computer simulations solve differential equations that describe physical phenomena and are often treated as noiseless ground truths for downstream tasks such as surrogate modelling and machine learning. In this talk, we consider ill-behaved systems, where the output varies non-smoothly with its inputs. A prominent example is turbulent transport in plasma simulations driven by unstable eigenmodes. These micro-instabilities are one of the dominant heat transport mechanisms that determine operational behaviour in a fusion reactor. But they are computationally expensive to simulate and difficult to predict, making the parameter space exploration challenging. We model these irregularities as diagonals of a kernel matrix using a heteroscedastic Gaussian process, and present early results demonstrating its potential both as an anomaly detector and as a way to improve regression performance.
 
 - **Speaker: Pavel Lipskiy**
 
