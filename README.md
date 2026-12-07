@@ -74,6 +74,8 @@ Tuesday, 8 December 2026
 |       | Joseph Muré (EDF)                                                       |
 |       | Tamadur Albaraghtheh (Helmholtz-Zentrum Hereon)                        |
 |       | Upasana Roy (University of Missouri-Columbia)                          |
+|       | Henri Gerigk (University of Oldenburg)                          |
+|       | Tung Le (University of Oldenburg)                                |
 | 15:00 | Mario Wille, Technical University of Munich                                            |
 |       | Title: High-Order ADER-DG on GPUs for Uncertainty Quantification of Landslide Tsunamis with ExaHyPE and UM-Bridge         |
 | 15:30 | Chung Ming Loi, Durham University                                            |
