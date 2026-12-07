@@ -54,7 +54,7 @@ Monday, 7 December 2026
 |       | ~~Title: Fast and Principled Equation Discovery from Chaos to Climate~~                           |       
 | 16:00 | Alice Gabriel, UC San Diego                                                                   |
 |       | Title: Uncertainty quantification for earthquake dynamic rupture simulations with SeisSol     |
-| 16:30 | Laura Scarbosio, Radboud University and Juliette Dubois, TU Berlin                            |
+| 16:30 | Laura Scarabosio, Radboud University and Juliette Dubois, TU Berlin                            |
 |       | Title: High-Dimensional Bayesian Level Set Inversion in Time-Domain Acoustic Waves with UM-Bridge |
 | 17:00 | Wrap up                                                                                       |
 
@@ -108,7 +108,7 @@ StatFEM-EUCLID relies on the solution of a finite element model and therefore re
 
    Abstract: Physics-based dynamic rupture simulations couple fault friction, earthquake source processes and seismic wave propagation, but their inputs (fault stresses, friction parameters, subsurface structure) are poorly constrained. I will show how we combine the open-source software SeisSol, running on supercomputers, with UM-Bridge for uncertainty quantification of earthquake rupture models, and discuss other UQ applications in our group that do not (yet) use UM-Bridge, with lessons learned for coupling large HPC codes to UQ workflows.
 
-- **Speakers: Laura Scarbosio, Juliette Dubois**
+- **Speakers: Laura Scarabosio, Juliette Dubois**
 
    Title: High-Dimensional Bayesian Level Set Inversion in Time-Domain Acoustic Waves with UM-Bridge
 
