@@ -76,14 +76,15 @@ Tuesday, 8 December 2026
 |       | Upasana Roy (University of Missouri-Columbia)                          |
 |       | Henri Gerigk (University of Oldenburg)                          |
 |       | Tung Le (University of Oldenburg)                                |
-| 15:00 | Mario Wille, Technical University of Munich                                            |
+| 15:00 | Coffee break                                                  |
+| 15:30 | Mario Wille, Technical University of Munich                                            |
 |       | Title: High-Order ADER-DG on GPUs for Uncertainty Quantification of Landslide Tsunamis with ExaHyPE and UM-Bridge         |
-| 15:30 | Chung Ming Loi, Durham University                                            |
+| 16:00 | Chung Ming Loi, Durham University                                            |
 |       | Title: Learning Noise from Plasma Simulation with a Heteroscedastic Gaussian Process                             |
-| 15:45 | Coffee break                                                            |
-| 16:10 | Pavel Lipskiy, Durham University                       |
+| 16:15 | Short break                                                          |
+| 16:30 | Pavel Lipskiy, Durham University                       |
 |       | Title: Faster Analytic Hessians in Roofit                                      |
-| 16:25 | Closing Remarks / Wrap-up                                               |
+| 16:45 | Closing Remarks / Wrap-up                                               |
 
 ## Abstracts
 
